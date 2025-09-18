@@ -1,5 +1,5 @@
 # Hello, I'm Chris Z and below you can find my cyber security portfolio!
-<a href="[https://www.linkedin.com/in/christopher-zaragoza-59214785/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/christopher-zaragoza-59214785/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 [Brief Introduction - Remove this afterwards]
 
